@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720"><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9d9d9" stroke-width=".7"/></pattern></defs><rect width="960" height="720" fill="#e7e7e7"/><rect width="960" height="720" fill="url(#grid)"/><g font-family="Inter,Arial,sans-serif">
+<rect x="66" y="74" width="828" height="572" rx="18" fill="#111"/>
+<circle cx="95" cy="103" r="5" fill="#fff"/><circle cx="114" cy="103" r="5" fill="#888"/><circle cx="133" cy="103" r="5" fill="#444"/>
+<text x="164" y="108" font-size="13" fill="#aaa">AI / CONNECTING THE PIECES</text><path d="M66 128H894" stroke="#444"/>
+<text x="104" y="192" font-size="39" font-weight="800" fill="#fff">A little less routine.</text><text x="105" y="228" font-size="16" fill="#aaa">A morning briefing, from a few moving parts.</text>
+<g fill="#242424" stroke="#555"><rect x="104" y="273" width="218" height="88" rx="12"/><rect x="371" y="273" width="218" height="88" rx="12"/><rect x="638" y="273" width="218" height="88" rx="12"/></g>
+<g fill="#fff" font-size="18" font-weight="600"><text x="127" y="311">Weather</text><text x="394" y="311">Plans</text><text x="661" y="311">News</text></g>
+<g fill="#aaa" font-size="12"><text x="127" y="338">EXTERNAL DATA</text><text x="394" y="338">PERSONAL CONTEXT</text><text x="661" y="338">DAILY UPDATES</text></g>
+<g stroke="#aaa" stroke-width="2" fill="none"><path d="M213 361V392H480M747 361V392H480M480 361V421"/><path d="M474 413L480 421L486 413"/></g>
+<rect x="291" y="423" width="378" height="64" rx="32" fill="#fff"/><text x="358" y="462" font-size="19" font-weight="700">Python + an AI model</text>
+<path d="M480 487V520M474 512L480 520L486 512" stroke="#aaa" stroke-width="2" fill="none"/>
+<rect x="104" y="523" width="752" height="82" rx="12" fill="#242424" stroke="#555"/><text x="128" y="555" font-size="12" letter-spacing="1.3" fill="#aaa">THE OUTPUT</text><text x="128" y="582" font-size="19" fill="#fff">One short briefing. Read aloud by my phone.</text>
+</g></svg>
